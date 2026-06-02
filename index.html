@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фотостудія</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">ФОТОСТУДІЯ</div>
+
+  <nav>
+    <button onclick="go('home')">Головна</button>
+    <button onclick="go('work')">Роботи</button>
+    <button onclick="go('about')">Про мене</button>
+    <button class="login-btn" onclick="openAuth()">Увійти</button>
+  </nav>
+</header>
+
+<section id="home" class="page active">
+
+  <div class="hero">
+    <h1>Фотографія,<br>що оживає</h1>
+    <p>Світло • Емоції • Атмосфера</p>
+    <button class="cta" onclick="go('work')">Переглянути роботи</button>
+  </div>
+
+  <div class="featured">
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1492724441997-5dc865305da7');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e');"></div>
+  </div>
+
+</section>
+
+
+<section id="work" class="page">
+
+  <h2>Вибрані роботи</h2>
+  <p class="sub">Кожна фотографія — окрема історія</p>
+
+  <div class="grid">
+
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1492724441997-5dc865305da7');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429');"></div>
+
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1520975922284-3b1c3c5c0f0f');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1500534623283-312aade485b7');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1');"></div>
+
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552');"></div>
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1519183071298-a2962be96f83');"></div>
+
+  </div>
+
+</section>
+
+<section id="about" class="page">
+
+  <div class="about">
+
+    <div class="about-grid">
+
+      <div class="about-text">
+        <h2>Про мене</h2>
+
+        <p>
+          Я фотограф, який працює зі світлом, емоціями та атмосферою.
+          Моє завдання — створювати кадри, що виглядають як сцени з фільму.
+        </p>
+
+        <div class="stats">
+          <div>📸 120+ проєктів</div>
+          <div>🌍 5 років досвіду</div>
+          <div>🏆 12 нагород</div>
+        </div>
+      </div>
+
+      <div class="about-photo"></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<div id="auth" class="modal">
+  <div class="modal-box">
+
+    <h2>✨ Вхід / Реєстрація</h2>
+    <p>Створи акаунт або увійди</p>
+
+    <input id="username" placeholder="Ім'я">
+    <input id="password" type="password" placeholder="Пароль">
+
+    <button class="big-btn" onclick="register()">Реєстрація</button>
+    <button class="big-btn dark" onclick="login()">Увійти</button>
+
+    <p id="msg"></p>
+
+    <button class="close" onclick="closeAuth()">✕</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
